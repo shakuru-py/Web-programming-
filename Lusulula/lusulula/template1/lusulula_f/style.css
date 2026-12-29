@@ -1,6 +1,11 @@
 body { background-color:ghostwhite;
 
 }
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
 h1 {
     color: white;
     font-size: 2em;
